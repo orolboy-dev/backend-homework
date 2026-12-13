@@ -1,0 +1,9 @@
+$kind: http-request
+name: http://localhost:3000/api/previews
+description: ""
+url: http://localhost:3000/api/previews
+method: POST
+body:
+  type: json
+  content: "{\"title\": \" O'rolboy      \"}"
+order: 1000
